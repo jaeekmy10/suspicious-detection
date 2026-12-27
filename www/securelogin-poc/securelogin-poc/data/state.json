@@ -1,0 +1,85 @@
+{
+    "users": {
+        "demo": {
+            "devices": [
+                "0d26f625bbe3"
+            ],
+            "failed": [],
+            "first_done": true
+        }
+    },
+    "events": [
+        {
+            "t": "2026-12-27 22:53:39",
+            "user": "demo",
+            "score": "-",
+            "level": "Failed login",
+            "device": "-",
+            "status": "-"
+        },
+        {
+            "t": "2026-12-27 22:54:11",
+            "user": "demo",
+            "score": 0,
+            "level": "Low",
+            "device": "0d26f625bbe3",
+            "status": "pending"
+        },
+        {
+            "t": "2026-12-27 22:54:33",
+            "user": "demo",
+            "score": "-",
+            "level": "Failed login",
+            "device": "-",
+            "status": "-"
+        },
+        {
+            "t": "2026-12-27 22:54:35",
+            "user": "demo",
+            "score": "-",
+            "level": "Failed login",
+            "device": "-",
+            "status": "-"
+        },
+        {
+            "t": "2026-12-27 22:54:37",
+            "user": "demo",
+            "score": "-",
+            "level": "Failed login",
+            "device": "-",
+            "status": "-"
+        },
+        {
+            "t": "2026-12-27 22:54:39",
+            "user": "demo",
+            "score": "-",
+            "level": "Failed login",
+            "device": "-",
+            "status": "-"
+        },
+        {
+            "t": "2026-12-27 22:54:49",
+            "user": "demo",
+            "score": 20,
+            "level": "Low",
+            "device": "0d26f625bbe3",
+            "status": "pending"
+        },
+        {
+            "t": "2026-12-27 22:55:05",
+            "user": "demo",
+            "score": "-",
+            "level": "Failed login",
+            "device": "-",
+            "status": "-"
+        },
+        {
+            "t": "2026-12-27 22:57:47",
+            "user": "demo",
+            "score": 0,
+            "level": "Low",
+            "device": "0d26f625bbe3",
+            "status": "pending"
+        }
+    ]
+}
